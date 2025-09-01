@@ -1,0 +1,28 @@
+// Create an empty array
+let fruits = [];
+
+// Add elements using push (adds to END)
+fruits.push("Apple");
+fruits.push("Banana");
+fruits.push("Mango");
+console.log("After push:", fruits); 
+// ["Apple", "Banana", "Mango"]
+
+// Remove last element using pop
+fruits.pop();
+console.log("After pop:", fruits); 
+// ["Apple", "Banana"]
+
+// Add element at the beginning using unshift
+fruits.unshift("Orange");
+console.log("After unshift:", fruits); 
+// ["Orange", "Apple", "Banana"]
+
+// Remove first element using shift
+fruits.shift();
+console.log("After shift:", fruits); 
+// ["Apple", "Banana"]
+
+// Access elements
+console.log("First fruit:", fruits[0]);   // Apple
+console.log("Second fruit:", fruits[1]);  // Banana
